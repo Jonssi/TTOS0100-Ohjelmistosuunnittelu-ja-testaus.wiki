@@ -21,12 +21,12 @@ Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 * REQ004	Kirjautuminen JAMK:n tunnuksilla
 
-* REQ009	JAMK:n ulkopuolisilla tunnuksilla kirjautuminen ei mahdollista
+* REQ009	Vain annetuilla tunnuksilla kirjautuminen mahdollista
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* NREQ001	Yleisten selaimien yhteensopivuus
-* NREQ003	Yhtäaikaisia käyttäjiä n. 100 kerrallaan
+* NREQ001	Toimii kaikilla selaimilla
+* NREQ004	Samaa työtä pystyy käsittelemään max 15henk.
 
 ### Ominaisuuteen liittyvät rajaukset
 
