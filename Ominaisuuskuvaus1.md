@@ -7,14 +7,14 @@ Koulutusvastaava hyväksyy opinnäytetyön ja määrää sille ohjaajan. Ohjaaja
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
+Näitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Opinnäytetyön lisääminen](https://github.com/Jonssi/TTOS0100/wiki/Usecase1)
 * [Itsearviointi](Usecase2)
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-[![](http://i.imgur.com/vTHVNd9.png)](https://ninjamock.com/s/NR89H)
+[![](http://i.imgur.com/1GUHcom.png)](https://ninjamock.com/s/MR89H)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
