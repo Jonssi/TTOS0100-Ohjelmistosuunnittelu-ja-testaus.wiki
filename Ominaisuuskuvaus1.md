@@ -9,7 +9,7 @@ Koulutusvastaava hyväksyy opinnäytetyön ja määrää sille ohjaajan. Ohjaaja
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Opinnäytetyön lisääminen](Usecase1)
+* [Opinnäytetyön lisääminen](usecase1)
 * [Itsearviointi](Usecase2)
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
